@@ -251,7 +251,7 @@ export default function Lab() {
           </Link>
 
           {/* Ribbit */}
-          <a href="https://ribbit.satishhebbal.design/" target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'none', display: 'block' }}>
+          <a href="https://ribbit.satishhebbal.com/" target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'none', display: 'block' }}>
             <CardContainer containerClassName="w-full p-0" className="w-full">
               <CardBody className="w-full h-[220px] relative border border-gray-200 overflow-hidden px-6 py-8"
                 style={{ background: 'linear-gradient(135deg, #eafaf0 0%, #ffffff 60%)', borderRadius: 0 }}>
@@ -392,7 +392,7 @@ export default function Lab() {
         <SectionLabel>Retired</SectionLabel>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {/* Datagini */}
-          <a href="https://datagini.satishhebbal.design/" target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'none', display: 'block' }}>
+          <a href="https://datagini.satishhebbal.com/" target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'none', display: 'block' }}>
             <CardContainer containerClassName="w-full p-0" className="w-full">
               <CardBody className="w-full h-[220px] relative border border-gray-200 overflow-hidden px-6 py-8"
                 style={{ background: 'linear-gradient(135deg, #f5f5f4 0%, #fafaf9 55%, #ecfdf3 100%)', borderRadius: 0 }}>

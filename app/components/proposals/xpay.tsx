@@ -863,7 +863,7 @@ export default function XPayProposal() {
 
               {/* Portfolio link button */}
               <a
-                href="https://satishhebbal.design"
+                href="https://satishhebbal.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
@@ -884,7 +884,7 @@ export default function XPayProposal() {
                 onMouseEnter={(e) => { e.currentTarget.style.borderColor = '#111'; e.currentTarget.style.background = '#fafafa'; }}
                 onMouseLeave={(e) => { e.currentTarget.style.borderColor = '#e5e7eb'; e.currentTarget.style.background = '#fff'; }}
               >
-                satishhebbal.design
+                satishhebbal.com
                 <svg width="11" height="11" viewBox="0 0 12 12" fill="none">
                   <path d="M2 10L10 2M10 2H4M10 2V8" stroke="#111" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"/>
                 </svg>

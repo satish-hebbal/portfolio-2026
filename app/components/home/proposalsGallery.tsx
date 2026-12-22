@@ -21,7 +21,7 @@ const proposals = [
     title: 'xPay Lander Redesign',
     description: "A fresh take on the xPay marketing website. Cleaner hierarchy, sharper conversion focus.",
     logoColor: '/images/proposals/Xpay/hero-asset-1.png',
-    href: 'https://xpay-lander-proposal.satishhebbal.design/',
+    href: 'https://xpay-lander-proposal.satishhebbal.com/',
     year: '2025',
     tag: 'Web Redesign',
     external: true,

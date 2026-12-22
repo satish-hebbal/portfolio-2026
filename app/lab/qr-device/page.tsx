@@ -35,7 +35,7 @@ const DEFAULT_STOPS: GStop[] = [
 ]
 
 const DEFAULTS: QRSettings = {
-  text: 'https://www.satishhebbal.design/',
+  text: 'https://www.satishhebbal.com/',
   moduleShape: 'rounded',
   cornerRoundness: 40,
   fgColor: '#111111',

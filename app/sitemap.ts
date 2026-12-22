@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next'
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.satishhebbal.design'
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.satishhebbal.com'
 
 // Public routes only. /works/private/* is intentionally absent, as are the
 // retired URLs served as 410 by proxy.ts. Listing the new
